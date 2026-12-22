@@ -4,104 +4,608 @@
 <title>TQQQ ETF Price Feed</title>
 <link>https://cm-fy.github.io/tqqq-etf-feed/</link>
 <description>Near-real-time TQQQ (ProShares UltraPro QQQ) price updates.</description>
-<lastBuildDate>Tue, 22 Dec 2026 04:36:33 -0500</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 12:14:32 -0500</lastBuildDate>
 <generator>fetch_tqqq_feed.py (custom)</generator>
 <image><url>https://cm-fy.github.io/tqqq-etf-feed/TQQQ.png</url><title>TQQQ ETF Price Feed</title><link>https://cm-fy.github.io/tqqq-etf-feed/</link></image>
 <item>
-<title><![CDATA[TQQQ: $52.59 [04:35 EST]]]></title>
+<title><![CDATA[TQQQ: $51.04 (-0.21, -0.40% vs 1h ago) [12:10 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0435</guid>
-<pubDate>Tue, 22 Dec 2026 04:35:00 -0500</pubDate>
+<guid>tqqq-20261222-1210</guid>
+<pubDate>Tue, 22 Dec 2026 12:10:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.59</p>
+<p><strong>Price:</strong> $51.04</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:35 EST</p>
-</div><br/><small>Published: 04:35 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 12:10 EST</p>
+</div><br/><small>Published: 12:10 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.57 [04:30 EST]]]></title>
+<title><![CDATA[TQQQ: $51.01 (-0.33, -0.64% vs 1h ago) [12:05 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0430</guid>
-<pubDate>Tue, 22 Dec 2026 04:30:00 -0500</pubDate>
+<guid>tqqq-20261222-1205</guid>
+<pubDate>Tue, 22 Dec 2026 12:05:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.57</p>
+<p><strong>Price:</strong> $51.01</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:30 EST</p>
-</div><br/><small>Published: 04:30 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 12:05 EST</p>
+</div><br/><small>Published: 12:05 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.76 [04:25 EST]]]></title>
+<title><![CDATA[TQQQ: $50.89 (-0.65, -1.27% vs 1h ago) [12:00 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0425</guid>
-<pubDate>Tue, 22 Dec 2026 04:25:00 -0500</pubDate>
+<guid>tqqq-20261222-1200</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.76</p>
+<p><strong>Price:</strong> $50.89</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:25 EST</p>
-</div><br/><small>Published: 04:25 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 12:00 EST</p>
+</div><br/><small>Published: 12:00 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.80 [04:20 EST]]]></title>
+<title><![CDATA[TQQQ: $51.28 (-0.10, -0.18% vs 1h ago) [11:55 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0420</guid>
-<pubDate>Tue, 22 Dec 2026 04:20:00 -0500</pubDate>
+<guid>tqqq-20261222-1155</guid>
+<pubDate>Tue, 22 Dec 2026 11:55:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.80</p>
+<p><strong>Price:</strong> $51.28</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:20 EST</p>
-</div><br/><small>Published: 04:20 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:55 EST</p>
+</div><br/><small>Published: 11:55 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.60 [04:15 EST]]]></title>
+<title><![CDATA[TQQQ: $51.42 (-0.16, -0.31% vs 1h ago) [11:50 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0415</guid>
-<pubDate>Tue, 22 Dec 2026 04:15:00 -0500</pubDate>
+<guid>tqqq-20261222-1150</guid>
+<pubDate>Tue, 22 Dec 2026 11:50:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.60</p>
+<p><strong>Price:</strong> $51.42</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:15 EST</p>
-</div><br/><small>Published: 04:15 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:50 EST</p>
+</div><br/><small>Published: 11:50 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.63 [04:10 EST]]]></title>
+<title><![CDATA[TQQQ: $51.43 (-0.43, -0.82% vs 1h ago) [11:45 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0410</guid>
-<pubDate>Tue, 22 Dec 2026 04:10:00 -0500</pubDate>
+<guid>tqqq-20261222-1145</guid>
+<pubDate>Tue, 22 Dec 2026 11:45:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.63</p>
+<p><strong>Price:</strong> $51.43</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:10 EST</p>
-</div><br/><small>Published: 04:10 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:45 EST</p>
+</div><br/><small>Published: 11:45 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.65 [04:05 EST]]]></title>
+<title><![CDATA[TQQQ: $51.38 (-0.27, -0.52% vs 1h ago) [11:40 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0405</guid>
-<pubDate>Tue, 22 Dec 2026 04:05:00 -0500</pubDate>
+<guid>tqqq-20261222-1140</guid>
+<pubDate>Tue, 22 Dec 2026 11:40:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.65</p>
+<p><strong>Price:</strong> $51.38</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:05 EST</p>
-</div><br/><small>Published: 04:05 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:40 EST</p>
+</div><br/><small>Published: 11:40 EST</small>]]></description>
 </item>
 <item>
-<title><![CDATA[TQQQ: $52.61 [04:00 EST]]]></title>
+<title><![CDATA[TQQQ: $51.30 (-0.43, -0.83% vs 1h ago) [11:35 EST]]]></title>
 <link>https://finance.yahoo.com/quote/TQQQ</link>
-<guid>tqqq-20261222-0400</guid>
-<pubDate>Tue, 22 Dec 2026 04:00:00 -0500</pubDate>
+<guid>tqqq-20261222-1135</guid>
+<pubDate>Tue, 22 Dec 2026 11:35:00 -0500</pubDate>
 <description><![CDATA[<div>
 <h2>TQQQ Stock Price Update</h2>
-<p><strong>Price:</strong> $52.61</p>
+<p><strong>Price:</strong> $51.30</p>
 <p><strong>Previous Close:</strong> $54.00</p>
-<p><strong>Timestamp (ET):</strong> 2026-12-22 04:00 EST</p>
-</div><br/><small>Published: 04:00 EST</small>]]></description>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:35 EST</p>
+</div><br/><small>Published: 11:35 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.21 (-0.57, -1.09% vs 1h ago) [11:30 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1130</guid>
+<pubDate>Tue, 22 Dec 2026 11:30:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.21</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:30 EST</p>
+</div><br/><small>Published: 11:30 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.23 (-0.81, -1.57% vs 1h ago) [11:25 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1125</guid>
+<pubDate>Tue, 22 Dec 2026 11:25:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.23</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:25 EST</p>
+</div><br/><small>Published: 11:25 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.01 (-0.97, -1.86% vs 1h ago) [11:20 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1120</guid>
+<pubDate>Tue, 22 Dec 2026 11:20:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.01</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:20 EST</p>
+</div><br/><small>Published: 11:20 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.16 (-0.74, -1.43% vs 1h ago) [11:15 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1115</guid>
+<pubDate>Tue, 22 Dec 2026 11:15:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.16</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:15 EST</p>
+</div><br/><small>Published: 11:15 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.24 (-0.17, -0.32% vs 1h ago) [11:10 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1110</guid>
+<pubDate>Tue, 22 Dec 2026 11:10:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.24</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:10 EST</p>
+</div><br/><small>Published: 11:10 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.34 (+0.03, +0.06% vs 1h ago) [11:05 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1105</guid>
+<pubDate>Tue, 22 Dec 2026 11:05:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.34</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:05 EST</p>
+</div><br/><small>Published: 11:05 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.54 (+0.14, +0.28% vs 1h ago) [11:00 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1100</guid>
+<pubDate>Tue, 22 Dec 2026 11:00:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.54</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 11:00 EST</p>
+</div><br/><small>Published: 11:00 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.38 (-0.26, -0.50% vs 1h ago) [10:55 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1055</guid>
+<pubDate>Tue, 22 Dec 2026 10:55:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.38</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:55 EST</p>
+</div><br/><small>Published: 10:55 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.58 (+0.17, +0.32% vs 1h ago) [10:50 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1050</guid>
+<pubDate>Tue, 22 Dec 2026 10:50:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.58</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:50 EST</p>
+</div><br/><small>Published: 10:50 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.86 (+0.31, +0.60% vs 1h ago) [10:45 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1045</guid>
+<pubDate>Tue, 22 Dec 2026 10:45:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.86</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:45 EST</p>
+</div><br/><small>Published: 10:45 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.65 (-0.15, -0.30% vs 1h ago) [10:40 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1040</guid>
+<pubDate>Tue, 22 Dec 2026 10:40:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.65</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:40 EST</p>
+</div><br/><small>Published: 10:40 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.73 (-0.02, -0.04% vs 1h ago) [10:35 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1035</guid>
+<pubDate>Tue, 22 Dec 2026 10:35:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.73</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:35 EST</p>
+</div><br/><small>Published: 10:35 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.78 (-0.06, -0.13% vs 1h ago) [10:30 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1030</guid>
+<pubDate>Tue, 22 Dec 2026 10:30:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.78</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:30 EST</p>
+</div><br/><small>Published: 10:30 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.04 (-0.25, -0.47% vs 1h ago) [10:25 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1025</guid>
+<pubDate>Tue, 22 Dec 2026 10:25:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.04</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:25 EST</p>
+</div><br/><small>Published: 10:25 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.97 (-0.34, -0.65% vs 1h ago) [10:20 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1020</guid>
+<pubDate>Tue, 22 Dec 2026 10:20:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.97</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:20 EST</p>
+</div><br/><small>Published: 10:20 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.90 (-0.45, -0.86% vs 1h ago) [10:15 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1015</guid>
+<pubDate>Tue, 22 Dec 2026 10:15:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.90</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:15 EST</p>
+</div><br/><small>Published: 10:15 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.41 (-0.93, -1.78% vs 1h ago) [10:10 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1010</guid>
+<pubDate>Tue, 22 Dec 2026 10:10:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.41</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:10 EST</p>
+</div><br/><small>Published: 10:10 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.31 (-0.96, -1.83% vs 1h ago) [10:05 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1005</guid>
+<pubDate>Tue, 22 Dec 2026 10:05:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.31</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:05 EST</p>
+</div><br/><small>Published: 10:05 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.40 (-0.69, -1.32% vs 1h ago) [10:00 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-1000</guid>
+<pubDate>Tue, 22 Dec 2026 10:00:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.40</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 10:00 EST</p>
+</div><br/><small>Published: 10:00 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.64 (-0.30, -0.57% vs 1h ago) [09:55 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0955</guid>
+<pubDate>Tue, 22 Dec 2026 09:55:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.64</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:55 EST</p>
+</div><br/><small>Published: 09:55 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.42 (-0.39, -0.76% vs 1h ago) [09:50 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0950</guid>
+<pubDate>Tue, 22 Dec 2026 09:50:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.42</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:50 EST</p>
+</div><br/><small>Published: 09:50 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.55 (-0.30, -0.58% vs 1h ago) [09:45 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0945</guid>
+<pubDate>Tue, 22 Dec 2026 09:45:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.55</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:45 EST</p>
+</div><br/><small>Published: 09:45 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.81 (-0.17, -0.34% vs 1h ago) [09:40 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0940</guid>
+<pubDate>Tue, 22 Dec 2026 09:40:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.81</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:40 EST</p>
+</div><br/><small>Published: 09:40 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.75 (-0.20, -0.38% vs 1h ago) [09:35 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0935</guid>
+<pubDate>Tue, 22 Dec 2026 09:35:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.75</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:35 EST</p>
+</div><br/><small>Published: 09:35 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.84 (-0.06, -0.12% vs 1h ago) [09:30 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0930</guid>
+<pubDate>Tue, 22 Dec 2026 09:30:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.84</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:30 EST</p>
+</div><br/><small>Published: 09:30 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.29 (+0.60, +1.16% vs 1h ago) [09:25 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0925</guid>
+<pubDate>Tue, 22 Dec 2026 09:25:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.29</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:25 EST</p>
+</div><br/><small>Published: 09:25 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.31 (+0.71, +1.38% vs 1h ago) [09:20 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0920</guid>
+<pubDate>Tue, 22 Dec 2026 09:20:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.31</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:20 EST</p>
+</div><br/><small>Published: 09:20 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.35 (+0.71, +1.37% vs 1h ago) [09:15 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0915</guid>
+<pubDate>Tue, 22 Dec 2026 09:15:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.35</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:15 EST</p>
+</div><br/><small>Published: 09:15 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.34 (+0.81, +1.57% vs 1h ago) [09:10 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0910</guid>
+<pubDate>Tue, 22 Dec 2026 09:10:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.34</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:10 EST</p>
+</div><br/><small>Published: 09:10 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.27 (+0.66, +1.28% vs 1h ago) [09:05 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0905</guid>
+<pubDate>Tue, 22 Dec 2026 09:05:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.27</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:05 EST</p>
+</div><br/><small>Published: 09:05 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $52.09 (+0.53, +1.03% vs 1h ago) [09:00 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0900</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $52.09</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 09:00 EST</p>
+</div><br/><small>Published: 09:00 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.94 (+0.15, +0.29% vs 1h ago) [08:55 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0855</guid>
+<pubDate>Tue, 22 Dec 2026 08:55:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.94</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:55 EST</p>
+</div><br/><small>Published: 08:55 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.81 (-0.10, -0.19% vs 1h ago) [08:50 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0850</guid>
+<pubDate>Tue, 22 Dec 2026 08:50:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.81</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:50 EST</p>
+</div><br/><small>Published: 08:50 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.85 (-0.04, -0.08% vs 1h ago) [08:45 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0845</guid>
+<pubDate>Tue, 22 Dec 2026 08:45:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.85</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:45 EST</p>
+</div><br/><small>Published: 08:45 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.98 (-0.13, -0.25% vs 1h ago) [08:40 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0840</guid>
+<pubDate>Tue, 22 Dec 2026 08:40:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.98</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:40 EST</p>
+</div><br/><small>Published: 08:40 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.95 (-0.12, -0.23% vs 1h ago) [08:35 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0835</guid>
+<pubDate>Tue, 22 Dec 2026 08:35:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.95</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:35 EST</p>
+</div><br/><small>Published: 08:35 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.90 (-0.21, -0.40% vs 1h ago) [08:30 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0830</guid>
+<pubDate>Tue, 22 Dec 2026 08:30:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.90</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:30 EST</p>
+</div><br/><small>Published: 08:30 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.69 (-0.43, -0.82% vs 1h ago) [08:25 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0825</guid>
+<pubDate>Tue, 22 Dec 2026 08:25:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.69</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:25 EST</p>
+</div><br/><small>Published: 08:25 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.60 (-0.53, -1.02% vs 1h ago) [08:20 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0820</guid>
+<pubDate>Tue, 22 Dec 2026 08:20:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.60</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:20 EST</p>
+</div><br/><small>Published: 08:20 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.64 (-0.51, -0.98% vs 1h ago) [08:15 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0815</guid>
+<pubDate>Tue, 22 Dec 2026 08:15:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.64</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:15 EST</p>
+</div><br/><small>Published: 08:15 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.53 (-0.68, -1.30% vs 1h ago) [08:10 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0810</guid>
+<pubDate>Tue, 22 Dec 2026 08:10:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.53</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:10 EST</p>
+</div><br/><small>Published: 08:10 EST</small>]]></description>
+</item>
+<item>
+<title><![CDATA[TQQQ: $51.61 (-0.59, -1.13% vs 1h ago) [08:05 EST]]]></title>
+<link>https://finance.yahoo.com/quote/TQQQ</link>
+<guid>tqqq-20261222-0805</guid>
+<pubDate>Tue, 22 Dec 2026 08:05:00 -0500</pubDate>
+<description><![CDATA[<div>
+<h2>TQQQ Stock Price Update</h2>
+<p><strong>Price:</strong> $51.61</p>
+<p><strong>Previous Close:</strong> $54.00</p>
+<p><strong>Timestamp (ET):</strong> 2026-12-22 08:05 EST</p>
+</div><br/><small>Published: 08:05 EST</small>]]></description>
 </item>
 </channel>
 </rss>
